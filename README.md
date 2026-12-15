@@ -8,7 +8,7 @@ Procure-to-pay (P2P) internal-audit analytics on real, licence-clean data: **Roc
 
 ## Interactive dashboard
 
-**Live:** https://alpha-analyst.github.io/p2p-audit-analytics/ *(goes live once GitHub Pages is enabled for this repo)*
+**Live:** [https://alpha-analyst.github.io/p2p-audit-analytics/](https://alpha-analyst.github.io/p2p-audit-analytics/)
 
 ![Dashboard overview](docs/web-dashboard.png)
 
