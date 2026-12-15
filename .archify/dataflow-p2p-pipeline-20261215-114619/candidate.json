@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "diagram_type": "dataflow",
+  "meta": {
+    "title": "P2P audit analytics pipeline",
+    "output": "docs/pipeline.html",
+    "locale": "en",
+    "quality_profile": "showcase"
+  },
+  "stages": [
+    { "label": "Source" },
+    { "label": "Load" },
+    { "label": "Test" },
+    { "label": "Triage" },
+    { "label": "Report" }
+  ],
+  "nodes": [
+    { "id": "csv", "type": "external", "label": "Rochdale spend CSVs", "sublabel": "Apr-Aug 2026, OGL v3", "stage": 0, "row": 1, "tag": "5 files" },
+    { "id": "load", "type": "backend", "label": "load.normalise", "sublabel": "credits, dates, redaction", "stage": 1, "row": 1, "tag": "125,162 lines" },
+    { "id": "dups", "type": "backend", "label": "Duplicate tests", "sublabel": "exact, 7-day, fuzzy name", "stage": 2, "row": 0 },
+    { "id": "thresh", "type": "backend", "label": "Threshold tests", "sublabel": "splits, clustering", "stage": 2, "row": 1 },
+    { "id": "pattern", "type": "backend", "label": "Pattern tests", "sublabel": "Benford, calendar, round", "stage": 2, "row": 2 },
+    { "id": "conc", "type": "backend", "label": "Concentration", "sublabel": "share, HHI", "stage": 2, "row": 3 },
+    { "id": "triage", "type": "security", "label": "Care triage", "sublabel": "tariff lines ranked lower", "stage": 3, "row": 1 },
+    { "id": "outputs", "type": "database", "label": "outputs/", "sublabel": "CSVs, summary.json, charts", "stage": 4, "row": 1 },
+    { "id": "report", "type": "frontend", "label": "Findings report", "sublabel": "IIA GIAS + ICAI SIA map", "stage": 4, "row": 2 }
+  ],
+  "flows": [
+    { "id": "raw", "from": "csv", "to": "load", "label": "cp1252 CSV", "variant": "emphasis" },
+    { "id": "l-dup", "from": "load", "to": "dups", "label": "named suppliers", "variant": "security" },
+    { "id": "l-thr", "from": "load", "to": "thresh", "label": "ledger", "variant": "emphasis" },
+    { "id": "l-pat", "from": "load", "to": "pattern", "label": "all amounts" },
+    { "id": "l-conc", "from": "load", "to": "conc", "label": "net spend" },
+    { "id": "d-tri", "from": "dups", "to": "triage", "label": "dup groups" },
+    { "id": "t-tri", "from": "thresh", "to": "triage", "label": "split clusters", "variant": "emphasis" },
+    { "id": "tri-out", "from": "triage", "to": "outputs", "label": "ranked exceptions", "variant": "emphasis" },
+    { "id": "p-out", "from": "pattern", "to": "outputs", "label": "test tables" },
+    { "id": "c-out", "from": "conc", "to": "outputs", "label": "supplier shares" },
+    { "id": "out-rep", "from": "outputs", "to": "report", "label": "headline numbers" }
+  ],
+  "cards": [
+    { "dot": "rose", "title": "Personal data", "items": ["Redacted-supplier lines (18.9%) stay in totals and Benford", "They are excluded from supplier-level tests"] },
+    { "dot": "amber", "title": "Not testable here", "items": ["No invoice number: fuzzy-invoice test is unit-tested only", "Thresholds are assumed until Rochdale's rules are confirmed"] }
+  ]
+}

@@ -1,0 +1,5 @@
+threshold,just_below,just_above,ratio_below_to_above,expected_ratio
+5000,742,546,1.36,1.1054
+25000,177,189,0.94,1.1054
+50000,34,38,0.89,1.1054
+100000,22,30,0.73,1.1054

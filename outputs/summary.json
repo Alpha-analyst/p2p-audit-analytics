@@ -1,0 +1,555 @@
+{
+  "profile": {
+    "lines": 125162,
+    "vouchers": 68761,
+    "named_suppliers": 2189,
+    "redacted_lines": 23658,
+    "gross_payments": 247481564.86,
+    "credits": -5702794.58,
+    "credit_lines": 5937,
+    "net": 241778770.28,
+    "date_min": "2026-04-01",
+    "date_max": "2026-08-28",
+    "by_month": [
+      {
+        "date": "2026-04",
+        "size": 18171,
+        "sum": 47335129.14
+      },
+      {
+        "date": "2026-05",
+        "size": 34226,
+        "sum": 49588867.61
+      },
+      {
+        "date": "2026-06",
+        "size": 22205,
+        "sum": 48911097.93
+      },
+      {
+        "date": "2026-07",
+        "size": 27811,
+        "sum": 49456491.39
+      },
+      {
+        "date": "2026-08",
+        "size": 22749,
+        "sum": 46487184.21
+      }
+    ]
+  },
+  "duplicates": {
+    "exact_groups": 2705,
+    "exact_value_at_risk": 25367833.55,
+    "exact_groups_noncare": 297,
+    "exact_value_at_risk_noncare": 911743.92,
+    "top_noncare": [
+      {
+        "supplier": "ALCEDO ORANGE LTD",
+        "amount": 10752.0,
+        "date": "2026-06-30 00:00:00",
+        "vouchers": 7,
+        "care": false,
+        "purpose": "PROVISIONS",
+        "directorate": "EARLY HELP AND SCHOOLS",
+        "value_at_risk": 64512.0
+      },
+      {
+        "supplier": "THE BOND BOARD LIMITED - OPERATIONAL ACCOUNT",
+        "amount": 42334.75,
+        "date": "2026-06-10 00:00:00",
+        "vouchers": 2,
+        "care": false,
+        "purpose": "GRANTS TO THE VOLUNTARY SECTOR",
+        "directorate": "NEIGHBOURHOODS AND ENVIRONMENT",
+        "value_at_risk": 42334.75
+      },
+      {
+        "supplier": "STEPPING STONE PROJECTS",
+        "amount": 40621.41,
+        "date": "2026-08-12 00:00:00",
+        "vouchers": 2,
+        "care": false,
+        "purpose": "GRANTS TO THE VOLUNTARY SECTOR",
+        "directorate": "NEIGHBOURHOODS AND ENVIRONMENT",
+        "value_at_risk": 40621.41
+      },
+      {
+        "supplier": "CHANNEL 3 CONSULTING LTD",
+        "amount": 38015.0,
+        "date": "2026-08-11 00:00:00",
+        "vouchers": 2,
+        "care": false,
+        "purpose": "CONSULTANT FEES",
+        "directorate": "CHILDREN\u2019S SOCIAL CARE",
+        "value_at_risk": 38015.0
+      },
+      {
+        "supplier": "DREAM BIG SPORTS",
+        "amount": 8276.0,
+        "date": "2026-07-03 00:00:00",
+        "vouchers": 4,
+        "care": false,
+        "purpose": "ACTIVITIES",
+        "directorate": "EARLY HELP AND SCHOOLS",
+        "value_at_risk": 24828.0
+      },
+      {
+        "supplier": "IPL PLASTICS UK LTD",
+        "amount": 15456.0,
+        "date": "2026-07-15 00:00:00",
+        "vouchers": 2,
+        "care": false,
+        "purpose": "PURCHASE OF FURNITURE AND EQUIPMENT",
+        "directorate": "NEIGHBOURHOODS AND ENVIRONMENT",
+        "value_at_risk": 15456.0
+      },
+      {
+        "supplier": "WOMENS HOUSING ACTION GROUP",
+        "amount": 15040.85,
+        "date": "2026-06-12 00:00:00",
+        "vouchers": 2,
+        "care": false,
+        "purpose": "SP BLOCK PAYMENTS - EXTERNAL",
+        "directorate": "COMMISSIONING AND STATUTORY",
+        "value_at_risk": 15040.85
+      },
+      {
+        "supplier": "WOMENS HOUSING ACTION GROUP",
+        "amount": 13250.0,
+        "date": "2026-08-07 00:00:00",
+        "vouchers": 2,
+        "care": false,
+        "purpose": "GRANTS TO THE VOLUNTARY SECTOR",
+        "directorate": "NEIGHBOURHOODS AND ENVIRONMENT",
+        "value_at_risk": 13250.0
+      },
+      {
+        "supplier": "EDSTART ROCHDALE LTD",
+        "amount": 6317.0,
+        "date": "2026-07-03 00:00:00",
+        "vouchers": 3,
+        "care": false,
+        "purpose": "ACTIVITIES",
+        "directorate": "EARLY HELP AND SCHOOLS",
+        "value_at_risk": 12634.0
+      },
+      {
+        "supplier": "GROUNDWORK LANDSCAPES LTD",
+        "amount": 11176.0,
+        "date": "2026-04-13 00:00:00",
+        "vouchers": 2,
+        "care": false,
+        "purpose": "MINOR BUILDING WORKS",
+        "directorate": "PROPERTY AND HIGHWAYS",
+        "value_at_risk": 11176.0
+      }
+    ],
+    "near_pairs": 538,
+    "near_pairs_noncare": 482,
+    "near_top_suppliers": {
+      "REED SPECIALIST RECRUITMENT LTD": 313,
+      "TPR CARE SERVICES LTD": 40,
+      "STEP AHEAD RESOURCES SERVICES LTD": 12,
+      "ALCEDO ORANGE LTD": 11,
+      "TIMEOUT CHILDRENS HOMES LTD": 11
+    },
+    "fuzzy_matches": 28,
+    "fuzzy_name_pairs": [
+      {
+        "supplier_a": "FRANKLIN CARE GROUP",
+        "supplier_b": "FRANKLIN CARE GROUP LTD"
+      },
+      {
+        "supplier_a": "MASTERPALM PROPERTIES LIMITED",
+        "supplier_b": "MASTERPALM PROPERTIES LTD"
+      }
+    ],
+    "invoice_fuzzy": "Not run: the published data has no invoice-number field."
+  },
+  "thresholds": {
+    "split_clusters": 1154,
+    "split_by_threshold": {
+      "5000": 855,
+      "25000": 195,
+      "50000": 90,
+      "100000": 14
+    },
+    "split_clusters_noncare": 456,
+    "top_noncare_splits": [
+      {
+        "supplier": "NHS GREATER MANCHESTER ICB",
+        "threshold": 100000,
+        "first_date": "2026-06-22 00:00:00",
+        "last_date": "2026-06-24 00:00:00",
+        "n_payments": 2,
+        "combined": 159099.72,
+        "max_single": 98631.0,
+        "purpose": "SERVICE LEVEL AGREEMENTS",
+        "care": false
+      },
+      {
+        "supplier": "HOLLINGWORTH ACADEMY",
+        "threshold": 100000,
+        "first_date": "2026-05-15 00:00:00",
+        "last_date": "2026-05-15 00:00:00",
+        "n_payments": 2,
+        "combined": 152036.0,
+        "max_single": 76018.0,
+        "purpose": "NEW CONSTRUCTION",
+        "care": false
+      },
+      {
+        "supplier": "BRAHM FUNDCO 2 LTD",
+        "threshold": 50000,
+        "first_date": "2026-08-04 00:00:00",
+        "last_date": "2026-08-04 00:00:00",
+        "n_payments": 4,
+        "combined": 150469.88,
+        "max_single": 37617.47,
+        "purpose": "PFI SCHEMES RPI",
+        "care": false
+      },
+      {
+        "supplier": "NHS GREATER MANCHESTER ICB",
+        "threshold": 50000,
+        "first_date": "2026-06-23 00:00:00",
+        "last_date": "2026-06-25 00:00:00",
+        "n_payments": 4,
+        "combined": 139136.63,
+        "max_single": 40323.9,
+        "purpose": "SERVICE LEVEL AGREEMENTS",
+        "care": false
+      },
+      {
+        "supplier": "ARTHUR J GALLAGHER INSURANCE BROKERS LTD SWINDON",
+        "threshold": 50000,
+        "first_date": "2026-08-18 00:00:00",
+        "last_date": "2026-08-18 00:00:00",
+        "n_payments": 4,
+        "combined": 136243.83,
+        "max_single": 46275.04,
+        "purpose": "TRANSACTIONS-EXPENDITURE",
+        "care": false
+      },
+      {
+        "supplier": "BIG LIFE SERVICES LIMITED",
+        "threshold": 100000,
+        "first_date": "2026-05-13 00:00:00",
+        "last_date": "2026-05-19 00:00:00",
+        "n_payments": 2,
+        "combined": 132872.57,
+        "max_single": 82872.57,
+        "purpose": "CONTRACTED SERVICES",
+        "care": false
+      },
+      {
+        "supplier": "NSL LIMITED",
+        "threshold": 100000,
+        "first_date": "2026-04-02 00:00:00",
+        "last_date": "2026-04-02 00:00:00",
+        "n_payments": 2,
+        "combined": 132755.54,
+        "max_single": 67982.74,
+        "purpose": "CAR PARKING CONTRACT",
+        "care": false
+      },
+      {
+        "supplier": "H BELL AND SONS ROCHDALE LTD",
+        "threshold": 50000,
+        "first_date": "2026-06-16 00:00:00",
+        "last_date": "2026-06-16 00:00:00",
+        "n_payments": 4,
+        "combined": 124579.93,
+        "max_single": 41678.18,
+        "purpose": "MINOR BUILDING WORKS",
+        "care": false
+      },
+      {
+        "supplier": "A AND T SURFACING LTD",
+        "threshold": 100000,
+        "first_date": "2026-05-26 00:00:00",
+        "last_date": "2026-05-28 00:00:00",
+        "n_payments": 2,
+        "combined": 121546.35,
+        "max_single": 69070.62,
+        "purpose": "MINOR BUILDING WORKS",
+        "care": false
+      },
+      {
+        "supplier": "TURNING POINT",
+        "threshold": 50000,
+        "first_date": "2026-04-30 00:00:00",
+        "last_date": "2026-04-30 00:00:00",
+        "n_payments": 3,
+        "combined": 121308.02,
+        "max_single": 48154.02,
+        "purpose": "CONTRACTED SERVICES",
+        "care": false
+      }
+    ],
+    "clustering": [
+      {
+        "threshold": 5000,
+        "just_below": 742,
+        "just_above": 546,
+        "ratio_below_to_above": 1.36,
+        "expected_ratio": 1.1054
+      },
+      {
+        "threshold": 25000,
+        "just_below": 177,
+        "just_above": 189,
+        "ratio_below_to_above": 0.94,
+        "expected_ratio": 1.1054
+      },
+      {
+        "threshold": 50000,
+        "just_below": 34,
+        "just_above": 38,
+        "ratio_below_to_above": 0.89,
+        "expected_ratio": 1.1054
+      },
+      {
+        "threshold": 100000,
+        "just_below": 22,
+        "just_above": 30,
+        "ratio_below_to_above": 0.73,
+        "expected_ratio": 1.1054
+      }
+    ]
+  },
+  "benford": {
+    "all_1d": {
+      "n": 97984,
+      "mad": 0.022765996947045317,
+      "chi2": 5408.444847969418,
+      "p_value": 0.0,
+      "conformity": "Nonconformity"
+    },
+    "all_2d": {
+      "n": 97984,
+      "mad": 0.004214183115905879,
+      "chi2": 34926.857989573764,
+      "p_value": 0.0,
+      "conformity": "Nonconformity"
+    },
+    "ex_tariffs_1d": {
+      "n": 71876,
+      "mad": 0.011543229525786965,
+      "chi2": 1129.1466985149953,
+      "p_value": 1.9419114621199735e-238,
+      "conformity": "Acceptable conformity"
+    },
+    "ex_tariffs_2d": {
+      "n": 71876,
+      "mad": 0.0015877866445072146,
+      "chi2": 2182.8588145846143,
+      "p_value": 0.0,
+      "conformity": "Acceptable conformity"
+    },
+    "tariff_amounts": {
+      "1512.00": 5065,
+      "352.32": 2090,
+      "660.62": 1520,
+      "402.00": 1359,
+      "454.00": 1348,
+      "1442.00": 1175,
+      "364.00": 922,
+      "1726.00": 922,
+      "534.00": 674,
+      "0.73": 626
+    },
+    "tariff_lines_removed": 33060
+  },
+  "other": {
+    "calendar_lines": 724,
+    "calendar_value": 1201415.59,
+    "calendar_by_reason": [
+      {
+        "reason": "Sunday",
+        "size": 724,
+        "sum": 1201415.5899999999
+      }
+    ],
+    "calendar_dates": {
+      "2026-04-26": 724
+    },
+    "round_lines": 458,
+    "round_value": 18968000.0,
+    "round_noncare_lines": 290,
+    "round_top_suppliers": {
+      "QUALIA CARE LTD IN ADMINISTRATION": 44,
+      "REDACTED - PERSONAL DATA": 35,
+      "DEEPLISH ACADEMY": 16,
+      "COVERAGE CARE SERVICES LTD": 13,
+      "SHAIKH HEALTHCARE LTD": 11,
+      "OLDHAM TOTAL CARE": 11,
+      "FS MOULT AND SON LTD": 10,
+      "DEANS COURT CHAMBERS": 10
+    },
+    "suppliers": 2181,
+    "hhi": 0.015807499622676864,
+    "top10_share": 0.2968209242124801,
+    "top10": [
+      {
+        "supplier": "GMCA",
+        "spend": 20319049.9,
+        "share": 0.09048879307823168,
+        "cum_share": 0.09048879307823168
+      },
+      {
+        "supplier": "WILSON BOWDEN DEVELOPMENTS LTD",
+        "spend": 8970691.370000001,
+        "share": 0.039950048803640614,
+        "cum_share": 0.1304388418818723
+      },
+      {
+        "supplier": "G M WASTE DISPOSAL AUTHORITY",
+        "spend": 7186394.0,
+        "share": 0.03200386449391247,
+        "cum_share": 0.16244270637578478
+      },
+      {
+        "supplier": "HOPWOOD HALL COLLEGE",
+        "spend": 6170599.45,
+        "share": 0.02748012823176837,
+        "cum_share": 0.18992283460755316
+      },
+      {
+        "supplier": "AXIOM EDUCATION ROCHDALE LIMITED",
+        "spend": 5360330.9399999995,
+        "share": 0.02387168099136875,
+        "cum_share": 0.2137945155989219
+      },
+      {
+        "supplier": "NORTHERN CARE ALLIANCE NHS FOUNDATION TRUST",
+        "spend": 4599340.32,
+        "share": 0.02048268775169689,
+        "cum_share": 0.2342772033506188
+      },
+      {
+        "supplier": "WILLMOTT DIXON CONSTRUCTION",
+        "spend": 4521082.52,
+        "share": 0.020134174710693054,
+        "cum_share": 0.25441137806131187
+      },
+      {
+        "supplier": "REED SPECIALIST RECRUITMENT LTD",
+        "spend": 4007984.3,
+        "share": 0.017849144707474795,
+        "cum_share": 0.27226052276878665
+      },
+      {
+        "supplier": "POSSABILITIES CIC ISF",
+        "spend": 2879627.23,
+        "share": 0.01282412287190217,
+        "cum_share": 0.2850846456406888
+      },
+      {
+        "supplier": "FUTURE DIRECTIONS CIC",
+        "spend": 2635354.3,
+        "share": 0.011736278571791298,
+        "cum_share": 0.2968209242124801
+      }
+    ],
+    "top_supplier_by_directorate": [
+      {
+        "directorate": "HEALTH AND SOCIAL CARE POOLED FUND",
+        "supplier": "LOCALA COMMUNITY PARTNERSHIPS",
+        "amount": 126.0,
+        "share": 1.0
+      },
+      {
+        "directorate": "FINANCE",
+        "supplier": "WHISTL UK LTD",
+        "amount": 4270.74,
+        "share": 1.0
+      },
+      {
+        "directorate": "COLLECTION FUND",
+        "supplier": "GMCA",
+        "amount": 11678855.0,
+        "share": 1.0
+      },
+      {
+        "directorate": "FINANCE CONTROL",
+        "supplier": "LLOYDS BANK PLC",
+        "amount": 963549.98,
+        "share": 0.925773024815339
+      },
+      {
+        "directorate": "BUSINESS RATES BID INCOME",
+        "supplier": "ROCHDALE TOWN CENTRE MANAGEMENT LTD",
+        "amount": 120000.0,
+        "share": 0.7253155621349737
+      },
+      {
+        "directorate": "BETTER CARE FUND POOLED BUDGET",
+        "supplier": "NORTHERN CARE ALLIANCE NHS FOUNDATION TRUST",
+        "amount": 1595006.75,
+        "share": 0.627140138612797
+      },
+      {
+        "directorate": "NEIGHBOURHOODS AND ENVIRONMENT",
+        "supplier": "G M WASTE DISPOSAL AUTHORITY",
+        "amount": 7186394.0,
+        "share": 0.41806953539673947
+      },
+      {
+        "directorate": "ECONOMY DIRECTORATE",
+        "supplier": "WILSON BOWDEN DEVELOPMENTS LTD",
+        "amount": 8970691.370000001,
+        "share": 0.2403804777492299
+      },
+      {
+        "directorate": "COMMISSIONING AND STATUTORY",
+        "supplier": "STEPPING STONE PROJECTS",
+        "amount": 204081.36,
+        "share": 0.23633701651681097
+      },
+      {
+        "directorate": "RESOURCES",
+        "supplier": "PHOENIX SOFTWARE LIMITED",
+        "amount": 2555036.2,
+        "share": 0.21347116759397786
+      },
+      {
+        "directorate": "PROPERTY AND HIGHWAYS",
+        "supplier": "GEORGE COX AND SONS LIMITED",
+        "amount": 2214586.03,
+        "share": 0.19963478683038594
+      },
+      {
+        "directorate": "PUBLIC HEALTH",
+        "supplier": "NORTHERN CARE ALLIANCE NHS FOUNDATION TRUST",
+        "amount": 2742297.08,
+        "share": 0.18414272558946407
+      },
+      {
+        "directorate": "EARLY HELP AND SCHOOLS",
+        "supplier": "AXIOM EDUCATION ROCHDALE LIMITED",
+        "amount": 5403093.96,
+        "share": 0.11103590464301967
+      },
+      {
+        "directorate": "CHILDREN\u2019S SOCIAL CARE",
+        "supplier": "REED SPECIALIST RECRUITMENT LTD",
+        "amount": 1103421.75,
+        "share": 0.08459370803620224
+      },
+      {
+        "directorate": "ADULT CARE LCO FUNCTIONS",
+        "supplier": "POSSABILITIES CIC ISF",
+        "amount": 2929634.68,
+        "share": 0.04966840194241672
+      }
+    ]
+  },
+  "thresholds_assumed": [
+    5000,
+    25000,
+    50000,
+    100000
+  ]
+}
