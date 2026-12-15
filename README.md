@@ -6,6 +6,22 @@ Procure-to-pay (P2P) internal-audit analytics on real, licence-clean data: **Roc
 
 ![Pipeline](docs/pipeline.svg)
 
+## Interactive dashboard
+
+**Live:** https://alpha-analyst.github.io/p2p-audit-analytics/ *(goes live once GitHub Pages is enabled for this repo)*
+
+![Dashboard overview](docs/web-dashboard.png)
+
+A static web dashboard over the real results in `outputs/`. It has nine pages: an overview of the eight findings, then duplicates (exact, same amount within 7 days, similar supplier names), split payments, threshold clustering, Benford's law, weekend and bank-holiday payments, round amounts, supplier concentration, and about/method. On the test pages you can filter by directorate, supplier, minimum amount and care payments. Charts have hover tooltips, tables sort and export to CSV, and every flagged group drills down to its payment lines. It is plain HTML, CSS and JavaScript with no dependencies or build step. It works on phones and supports dark mode.
+
+```bash
+.venv/bin/python scripts/build_web_data.py      # rebuilds web/data/dashboard.json from data/ and outputs/
+python3 -m http.server -d web 8000              # then open http://localhost:8000
+.venv/bin/pip install playwright && .venv/bin/python -m pytest -m e2e   # 18 browser tests (uses local Chrome)
+```
+
+`.github/workflows/pages.yml` publishes `web/` to GitHub Pages on every push to `main`. It needs a one-time setting: Settings → Pages → Source: GitHub Actions.
+
 ## Headline results
 
 | | |
@@ -65,7 +81,7 @@ Lines where the supplier is `REDACTED - PERSONAL DATA` are the council's own red
 
 ```bash
 python -m venv .venv && .venv/bin/pip install pandas rapidfuzz holidays scipy matplotlib pytest pytest-cov nbconvert ipykernel reportlab
-.venv/bin/python -m pytest --cov=src           # 23 tests, 100% line coverage
+.venv/bin/python -m pytest --cov=src           # 41 tests (18 browser tests need Chrome + playwright), 100% line coverage of src/
 .venv/bin/python scripts/run_audit.py          # writes outputs/ and charts
 .venv/bin/python scripts/build_notebook.py && .venv/bin/jupyter nbconvert --to notebook --execute --inplace notebooks/p2p_audit.ipynb
 .venv/bin/python scripts/md_to_pdf.py reports/findings_report.md reports/findings_report.pdf   # needs macOS Arial fonts
@@ -80,6 +96,7 @@ scripts/         run_audit.py · build_notebook.py · md_to_pdf.py
 notebooks/       executed walkthrough
 outputs/         exception CSVs, summary.json, charts/
 reports/         findings_report.md / .pdf
+web/             static dashboard (index.html, js/, data/dashboard.json)
 docs/            pipeline diagram (Archify HTML + SVG); .archify/ holds its source JSON
 ```
 

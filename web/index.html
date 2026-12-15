@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'">
+  <title>P2P audit analytics: Rochdale supplier payments</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">P2P</span>
+      <div>
+      <h1>Procure-to-pay audit analytics</h1>
+      <p class="sub" id="source-line">Loading data…</p>
+      </div>
+    </div>
+    <a class="repo" href="https://github.com/Alpha-analyst/p2p-audit-analytics">Method, code and report</a>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Audit tests">
+    <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button role="tab" data-tab="duplicates">Duplicates</button>
+    <button role="tab" data-tab="splits">Split payments</button>
+    <button role="tab" data-tab="thresholds">Threshold clustering</button>
+    <button role="tab" data-tab="benford">Benford's law</button>
+    <button role="tab" data-tab="calendar">Weekend &amp; holiday</button>
+    <button role="tab" data-tab="round">Round amounts</button>
+    <button role="tab" data-tab="concentration">Concentration</button>
+    <button role="tab" data-tab="about">About &amp; method</button>
+  </nav>
+
+  <section class="filters" id="filters" aria-label="Filters">
+    <label>Directorate <select id="f-dir"><option value="">All directorates</option></select></label>
+    <label>Supplier <input id="f-sup" type="search" placeholder="Search supplier name"></label>
+    <label>Min amount (£) <input id="f-min" type="number" min="0" step="100" value="0"></label>
+    <label class="check"><input id="f-care" type="checkbox" checked> Exclude care and per-client payments</label>
+    <button id="f-reset" class="ghost">Reset</button>
+  </section>
+
+  <main id="main">
+    <section id="status" class="status" role="status" aria-live="polite">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Loading 125,162 payment lines and test results…</p>
+    </section>
+    <section id="tab-overview" class="panel" hidden></section>
+    <section id="tab-duplicates" class="panel" hidden></section>
+    <section id="tab-splits" class="panel" hidden></section>
+    <section id="tab-thresholds" class="panel" hidden></section>
+    <section id="tab-benford" class="panel" hidden></section>
+    <section id="tab-calendar" class="panel" hidden></section>
+    <section id="tab-round" class="panel" hidden></section>
+    <section id="tab-concentration" class="panel" hidden></section>
+    <section id="tab-about" class="panel" hidden></section>
+  </main>
+
+  <div id="scrim" class="scrim" hidden></div>
+  <aside id="drawer" class="drawer" hidden aria-label="Flagged payment lines">
+    <div class="drawer-head">
+      <h2 id="drawer-title">Payment lines</h2>
+      <button id="drawer-close" class="ghost" aria-label="Close">✕</button>
+    </div>
+    <p id="drawer-note" class="muted"></p>
+    <div id="drawer-body"></div>
+  </aside>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+
+  <footer>
+    Exceptions are indicators for follow-up, not findings of error or fraud. Redacted
+    lines (personal data) are excluded from supplier-level tests. Data: <span id="licence"></span>.
+  </footer>
+
+  <script src="js/charts.js"></script>
+  <script src="js/table.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -7,6 +7,7 @@ dependencies = ["pandas>=2.2", "rapidfuzz>=3", "holidays>=0.50", "scipy>=1.11", 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+markers = ["e2e: browser tests against the static dashboard (need local Chrome)"]
 
 [tool.ruff]
 line-length = 100
