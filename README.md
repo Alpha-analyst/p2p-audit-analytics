@@ -1,5 +1,7 @@
 # P2P Audit Analytics: UK council supplier payments
 
+> This project is **Episode 7: The twin invoices** of [Alpha Analyst](https://alpha-analyst.github.io/#ep-p2p-audit-analytics), my portfolio told as a manga.
+
 Procure-to-pay (P2P) internal-audit analytics on real, licence-clean data: **Rochdale Borough Council's** published supplier payments for April to August 2026, which cover all spend, not only payments over £500. Python/pandas tests for duplicate payments, split payments, Benford's law, weekend and bank-holiday payments, round amounts and supplier concentration. Findings are mapped to the **IIA Global Internal Audit Standards** (effective 9 Jan 2025) and the **ICAI Standards on Internal Audit** (compendium as on Feb 2026).
 
 **Read first:** [`reports/findings_report.md`](reports/findings_report.md) (also as [PDF](reports/findings_report.pdf)) · walkthrough notebook [`notebooks/p2p_audit.ipynb`](notebooks/p2p_audit.ipynb)
